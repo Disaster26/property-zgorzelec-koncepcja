@@ -1,5 +1,5 @@
 
-@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Archivo";src:url(../fonts/archivo.woff2) format("woff2");font-weight:400 800;font-display:swap}
 :root{--c:#2E5478;--c2:#1F3A56;--g:#1C1A1B;--g2:#5A5658;--s:#F2F3F5;--l:#E3E4E8;--w:#fff;--max:1240px}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
