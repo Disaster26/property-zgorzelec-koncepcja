@@ -17,7 +17,7 @@
 <link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-1280.webp" imagesrcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" imagesizes="(max-width:899px) 100vw, 52vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1280.webp" imagesrcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" imagesizes="(max-width:899px) 178vh, 52vw" fetchpriority="high">
 <style>
 @font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:400 800;font-display:swap}
 :root{--c:#2E5478;--c2:#1F3A56;--g:#1C1A1B;--g2:#5A5658;--s:#F2F3F5;--l:#E3E4E8;--w:#fff;--max:1240px}
@@ -191,9 +191,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--c);outline-offse
 }
 @media (max-width:899px){
  body{font-size:16px}
- .hero{grid-template-columns:1fr}
- .hero-img{order:-1;height:30svh;min-height:180px;max-height:340px}
- .hero-txt{padding:22px 20px 26px}
+ .hero{display:flex;flex-direction:column;justify-content:flex-end;position:relative;min-height:calc(100svh - 65px);background:var(--c2)}
+ .hero-img{position:absolute;inset:0;height:auto;min-height:0}
+ .cookies{top:74px;bottom:auto;left:10px;right:10px;padding:10px 12px;font-size:13px;line-height:1.45}
+ .hero-img img{object-position:60% center}
+ .hero-txt{position:relative;z-index:1;padding:140px 20px 28px;background:linear-gradient(to top,rgba(16,30,46,.94) 0%,rgba(16,30,46,.9) 62%,rgba(16,30,46,0) 100%)}
  .hero h1{font-size:clamp(26px,7.4vw,34px)}
  .hero .lead{margin-top:12px;font-size:16px}
  .hero .cta{margin-top:24px;gap:10px;flex-wrap:nowrap}
@@ -258,7 +260,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--c);outline-offse
   <p class="adr"><span class="fl">13</span><span data-de="ul. Armii Krajowej 13, 59-900 Zgorzelec · Mo-Fr 8-16, Sa 8-13">ul. Armii Krajowej 13, 59-900 Zgorzelec · pon.-pt. 8-16, sob. 8-13</span></p>
  </div>
  <div class="hero-img">
-  <img src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" sizes="(max-width:899px) 100vw, 52vw" width="1280" height="720" alt="Urządzone biuro z czerwoną ścianą w lokalu przy ul. Armii Krajowej 13 w Zgorzelcu" fetchpriority="high">
+  <img src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" sizes="(max-width:899px) 178vh, 52vw" width="1280" height="720" alt="Urządzone biuro typu open space w lokalu przy ul. Armii Krajowej 13 w Zgorzelcu" fetchpriority="high">
  </div>
 </section>
 
@@ -330,7 +332,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--c);outline-offse
  <div class="wrap">
   <div class="head"><div><h2 data-de="So sehen die Flächen aus">Tak wyglądają wnętrza</h2><p data-de="Fotos aus den aktuellen Angeboten: Büros, Säle, die Produktionshalle und der Eingang.">Zdjęcia z obecnych ofert: biura, sale, hala produkcyjna i wejście.</p></div></div>
   <div class="gal">
-   <figure><img src="img/wnetrze-biuro-1280.webp" srcset="img/wnetrze-biuro-640.webp 640w, img/wnetrze-biuro-1280.webp 1280w" sizes="(max-width:899px) 100vw, 800px" width="1280" height="720" alt="Biuro typu open space w lokalu 112 na parterze" loading="lazy"><figcaption data-de="Büro 112, Erdgeschoss">Biuro 112, parter</figcaption></figure>
+   <figure><img src="img/wnetrze-biuro-1280.webp" srcset="img/wnetrze-biuro-640.webp 640w, img/wnetrze-biuro-1280.webp 1280w" sizes="(max-width:899px) 100vw, 800px" width="1280" height="720" alt="Biuro z recepcją w lokalu 112 na parterze" loading="lazy"><figcaption data-de="Büro 112, Erdgeschoss">Biuro 112, parter</figcaption></figure>
    <figure><img src="img/wnetrze-wejscie-640.webp" srcset="img/wnetrze-wejscie-640.webp 640w, img/wnetrze-wejscie-1280.webp 1280w" sizes="(max-width:899px) 100vw, 800px" width="640" height="360" alt="Wejście do lokalu 112 z łukowym przejściem" loading="lazy"><figcaption data-de="Eingang zu Fläche 112">Wejście do lokalu 112</figcaption></figure>
    <figure><img src="img/wnetrze-sala-640.webp" srcset="img/wnetrze-sala-640.webp 640w, img/wnetrze-sala-1280.webp 1280w" sizes="(max-width:899px) 50vw, 400px" width="640" height="360" alt="Sala z kolumnami w lokalu 111 na parterze" loading="lazy"><figcaption data-de="Fläche 111, 302 m²">Lokal 111, 302 m²</figcaption></figure>
    <figure><img src="img/wnetrze-hala-640.webp" srcset="img/wnetrze-hala-640.webp 640w, img/wnetrze-hala-1280.webp 1280w" sizes="(max-width:899px) 50vw, 400px" width="640" height="360" alt="Hala produkcyjna 400 na III piętrze" loading="lazy"><figcaption data-de="Halle 400, 485 m²">Hala 400, 485 m²</figcaption></figure>
