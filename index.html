@@ -1,443 +1,151 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="pl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex, nofollow" data-podglad>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow" data-podglad="" name="robots"/>
 <title>Lokale do wynajęcia w Zgorzelcu - biura, usługi, hale | Armii Krajowej 13</title>
-<meta name="description" content="Wolne lokale do wynajęcia w centrum Zgorzelca, ul. Armii Krajowej 13: biura, lokale usługowe, hale i magazyny od 17 do 485 m². Parking, ochrona 24 h, adaptacja pod najemcę.">
-<link rel="canonical" href="https://property.zgorzelec.pl/">
-<meta property="og:title" content="Lokale do wynajęcia w centrum Zgorzelca">
-<meta property="og:description" content="Biura, lokale usługowe, hale i magazyny przy ul. Armii Krajowej 13 w Zgorzelcu.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://property.zgorzelec.pl/">
-<meta property="og:image" content="https://property.zgorzelec.pl/img/hero-1280.webp">
-<meta name="theme-color" content="#2E5478">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-1280.webp" imagesrcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" imagesizes="(max-width:899px) 178vh, 52vw" fetchpriority="high">
-<style>
-@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:400 800;font-display:swap}
-:root{--c:#2E5478;--c2:#1F3A56;--g:#1C1A1B;--g2:#5A5658;--s:#F2F3F5;--l:#E3E4E8;--w:#fff;--max:1240px}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font:400 17px/1.6 "Archivo",system-ui,sans-serif;color:var(--g);background:var(--w)}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.015em;margin:0}
-h2{font-size:clamp(28px,3.4vw,44px)}
-h3{font-size:20px}
-p{margin:0}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font:700 16px/1 "Archivo",sans-serif;text-decoration:none;border:2px solid transparent;border-radius:4px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn-w{background:#fff;color:var(--c2)}
-.btn-w:hover{background:var(--g);color:#fff}
-.btn-o{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
-.btn-o:hover{background:#fff;color:var(--c2)}
-.btn-c{background:var(--c);color:#fff}
-.btn-c:hover{background:var(--c2)}
-/* przycisk pietra - motyw jak w windzie */
-.fl{display:inline-grid;place-items:center;width:34px;height:34px;flex:none;border:2px solid currentColor;border-radius:6px;font:800 15px/1 "Archivo",sans-serif}
-/* naglowek */
-.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--l)}
-.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
-.logo .fl{background:var(--c);border-color:var(--c);color:#fff;font-size:14px}
-.logo small{display:block;font-weight:500;font-size:12px;color:var(--g2);letter-spacing:0;margin-top:2px}
-.nav{display:flex;gap:26px}
-.nav a{text-decoration:none;font-weight:600;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
-.nav a:hover,.nav a.on{border-color:var(--c)}
-.lang{display:flex;border:1px solid var(--l);border-radius:4px;overflow:hidden}
-.lang button{border:0;background:#fff;font:700 13px/1 "Archivo",sans-serif;padding:9px 11px;cursor:pointer;color:var(--g2)}
-.lang button[aria-pressed=true]{background:var(--g);color:#fff}
-.tel{font-weight:700;text-decoration:none;white-space:nowrap;font-size:15px}
-.burger{display:none;width:44px;height:44px;border:1px solid var(--l);background:#fff;border-radius:4px;cursor:pointer;padding:0}
-.burger span{display:block;width:20px;height:2px;background:var(--g);margin:4px auto}
-/* pierwszy ekran */
-.hero{display:grid;grid-template-columns:48fr 52fr;background:var(--c);color:#fff}
-.hero-txt{display:flex;flex-direction:column;justify-content:center;padding:56px clamp(24px,4vw,72px) 56px max(24px,calc((100vw - var(--max))/2 + 24px))}
-.hero h1{font-size:clamp(34px,3.4vw,52px);max-width:19ch}
-.hero .lead{font-size:clamp(17px,1.3vw,20px);margin-top:22px;max-width:36ch;color:rgba(255,255,255,.92)}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.hero .adr{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:15px;color:rgba(255,255,255,.88)}
-.hero .adr .fl{width:30px;height:30px;font-size:13px}
-.hero-img{position:relative;height:min(720px,calc(100svh - 64px));min-height:520px}
-.hero-img img{width:100%;height:100%;object-fit:cover}
-/* pasek informacji */
-.info{border-bottom:1px solid var(--l)}
-.info .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;padding:18px 24px;font-size:15px;color:var(--g2)}
-.info b{color:var(--g)}
-/* sekcje */
-.sec{padding:96px 0}
-.sec-s{background:var(--s)}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;margin-bottom:36px}
-.head p{max-width:52ch;color:var(--g2);margin-top:12px}
-/* filtr pieter */
-.filtr{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.filtr span{font-size:14px;color:var(--g2);margin-right:4px}
-.filtr button{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 14px 0 6px;border:1px solid var(--l);background:#fff;border-radius:6px;font:600 14px/1 "Archivo",sans-serif;cursor:pointer;color:var(--g)}
-.filtr button .fl{width:30px;height:30px;font-size:13px;border-color:var(--g)}
-.filtr button.all{padding:0 16px}
-.filtr button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
-.filtr button[aria-pressed=true] .fl{border-color:#fff}
-/* karty lokali */
-.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 20px;margin:0 auto;max-width:calc(var(--max));scrollbar-width:thin;cursor:grab;scroll-padding-inline:24px;-webkit-overflow-scrolling:touch}
-.rail.drag{cursor:grabbing;scroll-snap-type:none}
-.rail.drag a{pointer-events:none}
-.card{flex:0 0 320px;scroll-snap-align:start;background:#fff;border:1px solid var(--l);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:border-color .2s,transform .2s}
-.card:hover{border-color:var(--c)}
-.card[hidden]{display:none}
-.card .ph{position:relative;aspect-ratio:3/2;background:var(--s)}
-.card .ph img{width:100%;height:100%;object-fit:cover}
-.card .ph .fl{position:absolute;left:12px;top:12px;background:#fff;color:var(--g);border-color:#fff}
-.card .ph.brak{display:grid;place-items:center;background:var(--c2);color:#fff;font-weight:700;font-size:15px}
-.card .bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h3{font-size:18px}
-.card .pp{font-size:14px;color:var(--g2)}
-.card .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;padding-top:12px;border-top:1px solid var(--l)}
-.card .m2{font-size:24px;font-weight:800;letter-spacing:-.02em}
-.card .cena{font-size:14px;text-align:right}
-.card .cena b{display:block;font-size:16px;color:var(--c)}
-.rail-nav{display:flex;gap:8px}
-.rail-nav button{width:48px;height:48px;border:1px solid var(--g);background:#fff;border-radius:6px;font-size:20px;cursor:pointer}
-.rail-nav button:hover{background:var(--g);color:#fff}
-.uwaga{font-size:14px;color:var(--g2);margin-top:8px}
-/* budynek - tablica informacyjna z holu */
-.bud{background:var(--g);color:#fff}
-.bud .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-.bud p{color:rgba(255,255,255,.82);margin-top:18px;max-width:54ch}
-.bud ul{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:10px}
-.bud li{display:flex;gap:12px;align-items:baseline;color:rgba(255,255,255,.9)}
-.bud li::before{content:"";width:10px;height:10px;flex:none;background:var(--c);transform:translateY(-1px)}
-.tablica{background:#262324;border:1px solid #3a3637;border-radius:6px;padding:10px 0}
-.tablica .t-h{display:flex;justify-content:space-between;padding:14px 22px 16px;border-bottom:1px solid #3a3637;font-size:14px;color:rgba(255,255,255,.65)}
-.tablica button{display:flex;width:100%;align-items:center;gap:16px;padding:16px 22px;background:none;border:0;border-bottom:1px solid #3a3637;color:#fff;font:600 16px/1.3 "Archivo",sans-serif;text-align:left;cursor:pointer}
-.tablica button:last-child{border-bottom:0}
-.tablica button:hover{background:#302c2d}
-.tablica button:hover .fl{background:var(--c);border-color:var(--c)}
-.tablica .n{margin-left:auto;font-size:14px;color:rgba(255,255,255,.7);white-space:nowrap}
-/* galeria */
-.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:8px}
-.gal figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:var(--s)}
-.gal figure:nth-child(1){grid-column:span 4}
-.gal figure:nth-child(2){grid-column:span 2}
-.gal figure:nth-child(n+3){grid-column:span 2}
-.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
-.gal figure:nth-child(2) img{aspect-ratio:auto;height:100%}
-.gal figcaption{position:absolute;left:0;bottom:0;padding:8px 12px;background:rgba(28,26,27,.82);color:#fff;font-size:13px;font-weight:600}
-/* pakiet najmu */
-.pak{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;margin-top:8px}
-.pak div{padding:26px 0;border-top:2px solid var(--g)}
-.pak h3{display:flex;gap:12px;align-items:center}
-.pak h3::before{content:"";width:12px;height:12px;background:var(--c);flex:none}
-.pak p{color:var(--g2);margin-top:10px;font-size:16px}
-/* kroki */
-.kroki{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:8px}
-.kroki div{border-left:2px solid var(--c);padding:4px 0 4px 20px}
-.kroki p{color:var(--g2);margin-top:8px;font-size:16px}
-/* pas z panorama miasta z obecnej strony */
-.pas{position:relative;background:var(--c2) url(img/panorama.webp) center bottom/cover no-repeat;color:#fff;padding:96px 0 104px;text-align:left}
-.pas h2{max-width:20ch}
-.pas p{margin-top:16px;max-width:52ch;color:rgba(255,255,255,.9)}
-.pas .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-/* kontakt */
-.kont{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.dane{display:grid;gap:18px;margin-top:26px}
-.dane div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--l)}
-.dane dt{color:var(--g2);font-size:15px}
-.dane dd{margin:0;font-weight:600}
-.dane a{text-decoration:none}
-.mapa{margin-top:28px;aspect-ratio:16/9;background:var(--s);border:1px solid var(--l);border-radius:6px;display:grid;place-items:center;overflow:hidden}
-.mapa iframe{width:100%;height:100%;border:0}
-form{background:var(--s);padding:32px;border-radius:6px;display:grid;gap:16px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
-input,select,textarea{font:400 16px/1.4 "Archivo",sans-serif;padding:13px 14px;border:1px solid #c9cad0;border-radius:4px;background:#fff;color:var(--g);width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--c);outline-offset:1px;border-color:var(--c)}
-.f-msg{font-size:14px;color:var(--c2);font-weight:600}
-/* stopka */
-.foot{background:var(--g);color:rgba(255,255,255,.8);padding:56px 0 28px;font-size:15px}
-.foot .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
-.foot h3{color:#fff;font-size:15px;margin-bottom:12px}
-.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.foot .cols>div{min-width:0}
-.foot a,.dane a{overflow-wrap:anywhere}
-.foot a{text-decoration:none}
-.foot a:hover{color:#fff}
-.foot .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;padding-top:20px;border-top:1px solid #3a3637;font-size:14px}
-.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
-.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
-.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
-.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
-.wylinka-badge b{font-weight:600}
-.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
-.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
-.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
-.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
-@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
-/* cookies */
-.cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;background:#fff;border:1px solid var(--l);box-shadow:0 8px 30px rgba(0,0,0,.12);border-radius:6px;padding:14px 16px;display:flex;gap:14px;align-items:center;font-size:14px}
-.cookies [hidden],.cookies[hidden]{display:none}
-.cookies button{flex:none;min-height:40px;padding:0 16px;font-size:14px}
-@media (max-width:1080px){
- .nav,.top .tel{display:none}
- .burger{display:block}
- .nav.open{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--l);padding:8px 24px 16px}
- .nav.open a{padding:14px 0;border-bottom:1px solid var(--l);font-size:17px}
- .nav.open a.on{color:var(--c);border-color:var(--l)}
- .pak{grid-template-columns:1fr 1fr}
- .foot .cols{grid-template-columns:1fr 1fr}
-}
-@media (max-width:899px){
- body{font-size:16px}
- .hero{display:flex;flex-direction:column;justify-content:flex-end;position:relative;min-height:calc(100svh - 65px);background:var(--c2)}
- .hero-img{position:absolute;inset:0;height:auto;min-height:0}
- .cookies{top:74px;bottom:auto;left:10px;right:10px;padding:10px 12px;font-size:13px;line-height:1.45}
- .hero-img img{object-position:22% center}
- .hero-txt{position:relative;z-index:1;padding:140px 20px 28px;background:linear-gradient(to top,rgba(16,30,46,.94) 0%,rgba(16,30,46,.9) 62%,rgba(16,30,46,0) 100%)}
- .hero h1{font-size:clamp(26px,7.4vw,34px)}
- .hero .lead{margin-top:12px;font-size:16px}
- .hero .cta{margin-top:24px;gap:10px;flex-wrap:nowrap}
- .hero .cta .btn{flex:1 1 auto;min-height:48px;padding:0 12px;font-size:15px;white-space:nowrap}
- .hero .cta .btn-o{flex:0 1 auto}
- .hero .adr{display:none}
- .sec{padding:64px 0}
- .wrap{padding:0 20px}
- .rail{padding:4px 20px 18px;scroll-padding-inline:20px}
- .filtr{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
- .filtr button{flex:none}
- .card{flex-basis:78vw;max-width:320px}
- .rail-nav{display:none}
- .bud .wrap,.kont{grid-template-columns:1fr;gap:40px}
- .gal{grid-template-columns:1fr 1fr;gap:8px}
- .gal figure:nth-child(n){grid-column:span 1}
- .gal figure:nth-child(1){grid-column:span 2}
- .gal figure:nth-child(2) img{aspect-ratio:16/9}
- .pak,.kroki{grid-template-columns:1fr}
- form{padding:22px}
- .dane div{grid-template-columns:96px 1fr}
- .pas{padding:64px 0 80px;background-image:url(img/panorama-960.webp)}
- .top .wrap{gap:10px;padding:0 16px}
- .logo{font-size:15px;gap:8px}
- .logo .fl{width:30px;height:30px;font-size:13px}
- .logo small{display:none}
- .lang button{padding:9px 8px}
- .burger{width:42px;height:42px}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Lokale do wynajęcia Zgorzelec - Armii Krajowej 13","url":"https://property.zgorzelec.pl/","image":"https://property.zgorzelec.pl/img/hero-1280.webp","logo":"https://property.zgorzelec.pl/favicon-192.png","telephone":"+48511235259","email":"biuro@property.zgorzelec.pl","address":{"@type":"PostalAddress","streetAddress":"ul. Armii Krajowej 13","postalCode":"59-900","addressLocality":"Zgorzelec","addressRegion":"dolnośląskie","addressCountry":"PL"},"geo":{"@type":"GeoCoordinates","latitude":51.150147,"longitude":15.011112},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"13:00"}],"areaServed":["Zgorzelec","Görlitz"]}
-</script>
+<meta content="Wolne lokale do wynajęcia w centrum Zgorzelca, ul. Armii Krajowej 13: biura, lokale usługowe, hale i magazyny od 17 do 485 m². Parking, ochrona 24 h, adaptacja pod najemcę." name="description"/>
+<link href="https://lokale-zgorzelec.pl/" rel="canonical"/>
+<link href="https://lokale-zgorzelec.pl/" hreflang="pl" rel="alternate"/><link href="https://lokale-zgorzelec.pl/de/" hreflang="de" rel="alternate"/><link href="https://lokale-zgorzelec.pl/" hreflang="x-default" rel="alternate"/>
+<meta content="Lokale do wynajęcia w Zgorzelcu - biura, usługi, hale | Armii Krajowej 13" property="og:title"/>
+<meta content="Wolne lokale do wynajęcia w centrum Zgorzelca, ul. Armii Krajowej 13: biura, lokale usługowe, hale i magazyny od 17 do 485 m². Parking, ochrona 24 h, adaptacja pod najemcę." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://lokale-zgorzelec.pl/" property="og:url"/>
+<meta content="https://lokale-zgorzelec.pl/img/hero-1280.webp" property="og:image"/>
+<meta content="#2E5478" name="theme-color"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="fonts/archivo.woff2" rel="preload" type="font/woff2"/>
+<link as="image" fetchpriority="high" href="img/hero-1280.webp" imagesizes="(max-width:899px) 178vh, 52vw" imagesrcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" rel="preload"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Lokale do wynajęcia Zgorzelec - Armii Krajowej 13", "url": "https://lokale-zgorzelec.pl/", "image": "https://lokale-zgorzelec.pl/img/hero-1280.webp", "logo": "https://lokale-zgorzelec.pl/favicon-192.png", "telephone": "+48511235259", "email": "biuro@property.zgorzelec.pl", "address": {"@type": "PostalAddress", "streetAddress": "ul. Armii Krajowej 13", "postalCode": "59-900", "addressLocality": "Zgorzelec", "addressRegion": "dolnośląskie", "addressCountry": "PL"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.150147, "longitude": 15.011112}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00"}], "areaServed": ["Zgorzelec", "Görlitz"]}</script>
 </head>
 <body>
 <header class="top">
- <div class="wrap">
-  <a class="logo" href="#" aria-label="Lokale do wynajęcia, Armii Krajowej 13, Zgorzelec"><span class="fl">13</span><span>property.zgorzelec<small data-de="Gewerbeflächen zur Miete, Armii Krajowej 13">Lokale do wynajęcia, Armii Krajowej 13</small></span></a>
-  <nav class="nav" id="nav" aria-label="Menu">
-   <a href="#" class="on" data-de="Startseite">Strona główna</a>
-   <a href="#lokale" data-de="Freie Flächen">Wolne lokale</a>
-   <a href="#budynek" data-de="Das Gebäude">Budynek</a>
-   <a href="#pakiet" data-de="Mietpaket">Pakiet najmu</a>
-   <a href="#kontakt" data-de="Kontakt">Kontakt</a>
-  </nav>
-  <a class="tel" href="tel:+48511235259">+48 511 235 259</a>
-  <div class="lang" role="group" aria-label="Język / Sprache"><button type="button" data-l="pl" aria-pressed="true">PL</button><button type="button" data-l="de" aria-pressed="false">DE</button></div>
-  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
- </div>
+<div class="wrap">
+<a aria-label="lokale-zgorzelec.pl, strona główna" class="logo" href="index.html"><span class="fl">13</span><span>lokale-zgorzelec.pl<small>Lokale do wynajęcia, Armii Krajowej 13</small></span></a>
+<nav aria-label="Menu" class="nav" id="nav"><a aria-current="page" class="on" href="index.html">Strona główna</a><a href="lokale.html">Lokale do wynajęcia</a><a href="budynek.html">Budynek i parking</a><a href="kontakt.html">Kontakt</a></nav>
+<a class="tel" href="tel:+48511235259">+48 511 235 259</a>
+<div aria-label="Język / Sprache" class="lang" role="group"><a aria-current="true" href="index.html" hreflang="pl" lang="pl">PL</a><a href="de/index.html" hreflang="de" lang="de">DE</a></div>
+<button aria-controls="nav" aria-expanded="false" aria-label="Menu" class="burger" type="button"><span></span><span></span><span></span></button>
+</div>
 </header>
-
 <main>
 <section class="hero">
- <div class="hero-txt">
-  <h1 data-de="Gewerbeflächen zur Miete im Zentrum von Zgorzelec">Lokale do wynajęcia w centrum Zgorzelca</h1>
-  <p class="lead" data-de="Büros, Dienstleistungsflächen, Hallen und Lager von 17 bis 485 m² unter einer Adresse. Wir passen die Fläche an Ihr Geschäft an.">Biura, lokale usługowe, hale i magazyny od 17 do 485 m² pod jednym adresem. Lokal dostosujemy do Twojej działalności.</p>
-  <div class="cta">
-   <a class="btn btn-w" href="#lokale" data-de="Freie Flächen ansehen">Zobacz wolne lokale</a>
-   <a class="btn btn-o" href="tel:+48511235259" data-de="Anrufen">Zadzwoń</a>
-  </div>
-  <p class="adr"><span class="fl">13</span><span data-de="ul. Armii Krajowej 13, 59-900 Zgorzelec · Mo-Fr 8-16, Sa 8-13">ul. Armii Krajowej 13, 59-900 Zgorzelec · pon.-pt. 8-16, sob. 8-13</span></p>
- </div>
- <div class="hero-img">
-  <img src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" sizes="(max-width:899px) 178vh, 52vw" width="1280" height="720" alt="Jasne, urządzone biuro z oknami w lokalu przy ul. Armii Krajowej 13 w Zgorzelcu" fetchpriority="high">
- </div>
+<div class="hero-txt">
+<h1>Lokale do wynajęcia w centrum Zgorzelca</h1>
+<p class="lead">Biura, lokale usługowe, hale i magazyny od 17 do 485 m² pod jednym adresem. Lokal dostosujemy do Twojej działalności.</p>
+<div class="cta">
+<a class="btn btn-w" href="lokale.html">Zobacz wolne lokale</a>
+<a class="btn btn-o" href="tel:+48511235259">Zadzwoń</a>
+</div>
+<p class="adr"><span class="fl">13</span><span>ul. Armii Krajowej 13, 59-900 Zgorzelec · pon.-pt. 8-16, sob. 8-13</span></p>
+</div>
+<div class="hero-img">
+<img alt="Jasne, urządzone biuro z oknami w lokalu przy ul. Armii Krajowej 13 w Zgorzelcu" fetchpriority="high" height="720" sizes="(max-width:899px) 178vh, 52vw" src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" width="1280"/>
+</div>
 </section>
-
 <div class="info"><div class="wrap">
- <span data-de="&lt;b&gt;14 freie Flächen&lt;/b&gt; zur Auswahl"><b>14 wolnych lokali</b> do wyboru</span>
- <span data-de="&lt;b&gt;Parkplatz&lt;/b&gt; eingezäunt und videoüberwacht"><b>Parking</b> ogrodzony i monitorowany</span>
- <span data-de="&lt;b&gt;24 h&lt;/b&gt; Bewachung des Gebäudes"><b>Ochrona 24 h</b> budynku</span>
- <span data-de="&lt;b&gt;Stadtzentrum&lt;/b&gt;, nahe Busbahnhof und Ämtern"><b>Centrum miasta</b>, blisko dworca i urzędów</span>
+<span><b>14 wolnych lokali</b> do wyboru</span>
+<span><b>Parking</b> ogrodzony i monitorowany</span>
+<span><b>Ochrona 24 h</b> budynku</span>
+<span><b>Centrum miasta</b>, blisko dworca i urzędów</span>
 </div></div>
-
 <section class="sec sec-s" id="lokale">
- <div class="wrap">
-  <div class="head">
-   <div>
-    <h2 data-de="Freie Flächen">Wolne lokale</h2>
-    <p data-de="Wählen Sie das Stockwerk wie im Aufzug. Preise pro m² und Monat laut aktuellem Angebot.">Wybierz piętro jak w windzie. Ceny za m² i za miesiąc według obecnej oferty.</p>
-   </div>
-   <div class="rail-nav"><button type="button" data-k="-1" aria-label="Poprzednie">&larr;</button><button type="button" data-k="1" aria-label="Następne">&rarr;</button></div>
-  </div>
-  <div class="filtr" role="group" aria-label="Piętro">
-   <span data-de="Stockwerk:">Piętro:</span>
-   <button type="button" class="all" data-p="all" aria-pressed="true" data-de="Alle">Wszystkie</button>
-   <button type="button" data-p="-1" aria-pressed="false"><span class="fl">-1</span><span data-de="Untergeschoss">Podziemie</span></button><button type="button" data-p="0" aria-pressed="false"><span class="fl">0</span><span data-de="Erdgeschoss">Parter</span></button><button type="button" data-p="1" aria-pressed="false"><span class="fl">1</span><span data-de="1. OG">I piętro</span></button><button type="button" data-p="2" aria-pressed="false"><span class="fl">2</span><span data-de="2. OG">II piętro</span></button><button type="button" data-p="3" aria-pressed="false"><span class="fl">3</span><span data-de="3. OG">III piętro</span></button>
-  </div>
- </div>
- <div class="rail" id="rail" style="margin-top:22px">
-  <article class="card" data-p="-1"><div class="ph"><img src="img/ol8897c6b0e090-480.webp" srcset="img/ol8897c6b0e090-480.webp 480w, img/ol8897c6b0e090-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal użytkowy / Magazyn, 141,20 m², Podziemie" loading="lazy" draggable="false"><span class="fl">-1</span></div><div class="bd"><h3 data-de="Gewerbe / Lager">Lokal użytkowy / Magazyn</h3><p class="pp" data-de="Untergeschoss · gut">Podziemie · stan: dobry</p><div class="row"><span class="m2">141,20 m²</span><span class="cena"><b>21,00 zł/m²</b><span data-de="2 965,20 zł/Monat">2 965,20 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="0"><div class="ph"><img src="img/ol333f303cd4ab-480.webp" srcset="img/ol333f303cd4ab-480.webp 480w, img/ol333f303cd4ab-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokale / Praktyki / Warsztaty 111, 302,03 m², Parter" loading="lazy" draggable="false"><span class="fl">0</span></div><div class="bd"><h3 data-de="Flächen / Praxen / Werkstätten 111">Lokale / Praktyki / Warsztaty 111</h3><p class="pp" data-de="Erdgeschoss · sehr gut">Parter · stan: bardzo dobry</p><div class="row"><span class="m2">302,03 m²</span><span class="cena"><b>25,00 zł/m²</b><span data-de="7 550,75 zł/Monat">7 550,75 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="0"><div class="ph"><img src="img/ol779481ee6e3d-480.webp" srcset="img/ol779481ee6e3d-480.webp 480w, img/ol779481ee6e3d-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal biurowy / Praktyki 112, 76 m², Parter" loading="lazy" draggable="false"><span class="fl">0</span></div><div class="bd"><h3 data-de="Büro / Praxis 112">Lokal biurowy / Praktyki 112</h3><p class="pp" data-de="Erdgeschoss · hoher Standard">Parter · stan: wysoki standard</p><div class="row"><span class="m2">76 m²</span><span class="cena"><b>25,00 zł/m²</b><span data-de="1 900,00 zł/Monat">1 900,00 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="1"><div class="ph"><img src="img/ol006e3026a3c2-480.webp" srcset="img/ol006e3026a3c2-480.webp 480w, img/ol006e3026a3c2-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal użytkowy 204, 119,27 m², I piętro" loading="lazy" draggable="false"><span class="fl">1</span></div><div class="bd"><h3 data-de="Gewerbefläche 204">Lokal użytkowy 204</h3><p class="pp" data-de="1. OG · sehr gut">I piętro · stan: bardzo dobry</p><div class="row"><span class="m2">119,27 m²</span><span class="cena"><b>23,00 zł/m²</b><span data-de="2 743,21 zł/Monat">2 743,21 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="1"><div class="ph"><img src="img/ol00da5d888c15-480.webp" srcset="img/ol00da5d888c15-480.webp 480w, img/ol00da5d888c15-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal biurowy 202, 60,03 m², I piętro" loading="lazy" draggable="false"><span class="fl">1</span></div><div class="bd"><h3 data-de="Büro 202">Lokal biurowy 202</h3><p class="pp" data-de="1. OG · hoher Standard">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">60,03 m²</span><span class="cena"><b>30,00 zł/m²</b><span data-de="1 800,90 zł/Monat">1 800,90 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="1"><div class="ph"><img src="img/ol774310427877-480.webp" srcset="img/ol774310427877-480.webp 480w, img/ol774310427877-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal biurowy 203, 55,81 m², I piętro" loading="lazy" draggable="false"><span class="fl">1</span></div><div class="bd"><h3 data-de="Büro 203">Lokal biurowy 203</h3><p class="pp" data-de="1. OG · hoher Standard">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">55,81 m²</span><span class="cena"><b>30,00 zł/m²</b><span data-de="1 674,30 zł/Monat">1 674,30 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="1"><div class="ph"><img src="img/ol337404b813a5-480.webp" srcset="img/ol337404b813a5-480.webp 480w, img/ol337404b813a5-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal biurowy 203, 53,42 m², I piętro" loading="lazy" draggable="false"><span class="fl">1</span></div><div class="bd"><h3 data-de="Büro 203">Lokal biurowy 203</h3><p class="pp" data-de="1. OG · hoher Standard">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">53,42 m²</span><span class="cena"><b>30,00 zł/m²</b><span data-de="1 602,60 zł/Monat">1 602,60 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="1"><div class="ph"><img src="img/ol22fd3ea5c923-480.webp" srcset="img/ol22fd3ea5c923-480.webp 480w, img/ol22fd3ea5c923-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal biurowy 202, 52,98 m², I piętro" loading="lazy" draggable="false"><span class="fl">1</span></div><div class="bd"><h3 data-de="Büro 202">Lokal biurowy 202</h3><p class="pp" data-de="1. OG · hoher Standard">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">52,98 m²</span><span class="cena"><b>30,00 zł/m²</b><span data-de="1 589,40 zł/Monat">1 589,40 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="1"><div class="ph"><img src="img/ol3397cedfb63b-480.webp" srcset="img/ol3397cedfb63b-480.webp 480w, img/ol3397cedfb63b-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal biurowy 203, 45,41 m², I piętro" loading="lazy" draggable="false"><span class="fl">1</span></div><div class="bd"><h3 data-de="Büro 203">Lokal biurowy 203</h3><p class="pp" data-de="1. OG · hoher Standard">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">45,41 m²</span><span class="cena"><b>30,00 zł/m²</b><span data-de="1 362,30 zł/Monat">1 362,30 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="1"><div class="ph brak"><span data-de="Fotos folgen">Zdjęcia wkrótce</span><span class="fl" style="position:absolute;left:12px;top:12px;background:#fff;color:#1C1A1B;border-color:#fff">1</span></div><div class="bd"><h3 data-de="Gewerbe / Büro 205">Lokal użytkowy / biurowy 205</h3><p class="pp" data-de="1. OG · gut">I piętro · stan: dobry</p><div class="row"><span class="m2">17,72 m²</span><span class="cena"><b>22,00 zł/m²</b><span data-de="389,84 zł/Monat">389,84 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="2"><div class="ph"><img src="img/ol110adab40ac9-480.webp" srcset="img/ol110adab40ac9-480.webp 480w, img/ol110adab40ac9-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal użytkowy / biurowy 311, 32,36 m², II piętro" loading="lazy" draggable="false"><span class="fl">2</span></div><div class="bd"><h3 data-de="Gewerbe / Büro 311">Lokal użytkowy / biurowy 311</h3><p class="pp" data-de="2. OG · gut">II piętro · stan: dobry</p><div class="row"><span class="m2">32,36 m²</span><span class="cena"><b>22,00 zł/m²</b><span data-de="711,92 zł/Monat">711,92 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="3"><div class="ph"><img src="img/ol001f10bd251a-480.webp" srcset="img/ol001f10bd251a-480.webp 480w, img/ol001f10bd251a-800.webp 800w" sizes="320px" width="480" height="270" alt="Hala / Produkcja / Magazyn 400, 484,96 m², III piętro" loading="lazy" draggable="false"><span class="fl">3</span></div><div class="bd"><h3 data-de="Halle / Produktion / Lager 400">Hala / Produkcja / Magazyn 400</h3><p class="pp" data-de="3. OG · gut">III piętro · stan: dobry</p><div class="row"><span class="m2">484,96 m²</span><span class="cena"><b>21,00 zł/m²</b><span data-de="10 184,16 zł/Monat">10 184,16 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="3"><div class="ph"><img src="img/ol3306c29423db-480.webp" srcset="img/ol3306c29423db-480.webp 480w, img/ol3306c29423db-800.webp 800w" sizes="320px" width="480" height="270" alt="Hala / Produkcja / Magazyn 402, 115,50 m², III piętro" loading="lazy" draggable="false"><span class="fl">3</span></div><div class="bd"><h3 data-de="Halle / Produktion / Lager 402">Hala / Produkcja / Magazyn 402</h3><p class="pp" data-de="3. OG · renovierungsbedürftig">III piętro · stan: wymaga remontu</p><div class="row"><span class="m2">115,50 m²</span><span class="cena"><b>21,00 zł/m²</b><span data-de="2 425,50 zł/Monat">2 425,50 zł/mies.</span></span></div></div></article>
-  <article class="card" data-p="3"><div class="ph"><img src="img/ol22511d06f8fb-480.webp" srcset="img/ol22511d06f8fb-480.webp 480w, img/ol22511d06f8fb-800.webp 800w" sizes="320px" width="480" height="270" alt="Lokal biurowy 405, 50,61 m², III piętro" loading="lazy" draggable="false"><span class="fl">3</span></div><div class="bd"><h3 data-de="Büro 405">Lokal biurowy 405</h3><p class="pp" data-de="3. OG · renovierungsbedürftig">III piętro · stan: wymaga remontu</p><div class="row"><span class="m2">50,61 m²</span><span class="cena"><b>21,00 zł/m²</b><span data-de="1 062,81 zł/Monat">1 062,81 zł/mies.</span></span></div></div></article>
- </div>
- <div class="wrap"><p class="uwaga" data-de="Auf der neuen Website erhält jede Fläche eine eigene Unterseite mit Fotogalerie, allen Daten und Kontaktformular.">Na nowej stronie każdy lokal dostanie własną podstronę z galerią zdjęć, danymi i formularzem kontaktu.</p></div>
+<div class="wrap">
+<div class="head">
+<div>
+<h2>Wolne lokale</h2>
+<p>Wybierz piętro jak w windzie. Ceny za m² i za miesiąc według obecnej oferty.</p>
+</div>
+<div class="rail-nav"><button aria-label="Poprzednie" data-k="-1" type="button">←</button><button aria-label="Następne" data-k="1" type="button">→</button></div>
+</div>
+<div aria-label="Piętro" class="filtr" role="group">
+<span>Piętro:</span>
+<button aria-pressed="true" class="all" data-p="all" type="button">Wszystkie</button>
+<button aria-pressed="false" data-p="-1" type="button"><span class="fl">-1</span><span>Podziemie</span></button><button aria-pressed="false" data-p="0" type="button"><span class="fl">0</span><span>Parter</span></button><button aria-pressed="false" data-p="1" type="button"><span class="fl">1</span><span>I piętro</span></button><button aria-pressed="false" data-p="2" type="button"><span class="fl">2</span><span>II piętro</span></button><button aria-pressed="false" data-p="3" type="button"><span class="fl">3</span><span>III piętro</span></button>
+</div>
+</div>
+<div class="rail" data-lista="" id="rail" style="margin-top:22px">
+<a class="card" data-p="-1" data-r="h" href="lokal/lokal-uzytkowy-magazyn-wejscie-z-zewnatrz-141-20-m2.html"><div class="ph"><img alt="Lokal użytkowy / Magazyn, 141,20 m², Podziemie" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol8897c6b0e090-480.webp" srcset="img/ol8897c6b0e090-480.webp 480w, img/ol8897c6b0e090-800.webp 800w" width="480"/><span class="fl">-1</span></div><div class="bd"><h3>Lokal użytkowy / Magazyn</h3><p class="pp">Podziemie · stan: dobry</p><div class="row"><span class="m2">141,20 m²</span><span class="cena"><b>21,00 zł/m²</b><span>2 965,20 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="0" data-r="u" href="lokal/lokale-praktyki-warsztaty-111-302-03-m2.html"><div class="ph"><img alt="Lokale / Praktyki / Warsztaty 111, 302,03 m², Parter" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol333f303cd4ab-480.webp" srcset="img/ol333f303cd4ab-480.webp 480w, img/ol333f303cd4ab-800.webp 800w" width="480"/><span class="fl">0</span></div><div class="bd"><h3>Lokale / Praktyki / Warsztaty 111</h3><p class="pp">Parter · stan: bardzo dobry</p><div class="row"><span class="m2">302,03 m²</span><span class="cena"><b>25,00 zł/m²</b><span>7 550,75 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="0" data-r="b" href="lokal/lokal-biurowy-praktyki-112-76-m2.html"><div class="ph"><img alt="Lokal biurowy / Praktyki 112, 76 m², Parter" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol779481ee6e3d-480.webp" srcset="img/ol779481ee6e3d-480.webp 480w, img/ol779481ee6e3d-800.webp 800w" width="480"/><span class="fl">0</span></div><div class="bd"><h3>Lokal biurowy / Praktyki 112</h3><p class="pp">Parter · stan: wysoki standard</p><div class="row"><span class="m2">76 m²</span><span class="cena"><b>25,00 zł/m²</b><span>1 900,00 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="1" data-r="u" href="lokal/lokal-uzytkowy-204-119-27-m2.html"><div class="ph"><img alt="Lokal użytkowy 204, 119,27 m², I piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol006e3026a3c2-480.webp" srcset="img/ol006e3026a3c2-480.webp 480w, img/ol006e3026a3c2-800.webp 800w" width="480"/><span class="fl">1</span></div><div class="bd"><h3>Lokal użytkowy 204</h3><p class="pp">I piętro · stan: bardzo dobry</p><div class="row"><span class="m2">119,27 m²</span><span class="cena"><b>23,00 zł/m²</b><span>2 743,21 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="1" data-r="b" href="lokal/lokal-biurowy-202-60-03-m2.html"><div class="ph"><img alt="Lokal biurowy 202, 60,03 m², I piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol00da5d888c15-480.webp" srcset="img/ol00da5d888c15-480.webp 480w, img/ol00da5d888c15-800.webp 800w" width="480"/><span class="fl">1</span></div><div class="bd"><h3>Lokal biurowy 202</h3><p class="pp">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">60,03 m²</span><span class="cena"><b>30,00 zł/m²</b><span>1 800,90 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="1" data-r="b" href="lokal/lokal-biurowy-203-55-81-m2.html"><div class="ph"><img alt="Lokal biurowy 203, 55,81 m², I piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol774310427877-480.webp" srcset="img/ol774310427877-480.webp 480w, img/ol774310427877-800.webp 800w" width="480"/><span class="fl">1</span></div><div class="bd"><h3>Lokal biurowy 203</h3><p class="pp">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">55,81 m²</span><span class="cena"><b>30,00 zł/m²</b><span>1 674,30 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="1" data-r="b" href="lokal/lokal-biurowy-203-53-42-m2.html"><div class="ph"><img alt="Lokal biurowy 203, 53,42 m², I piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol337404b813a5-480.webp" srcset="img/ol337404b813a5-480.webp 480w, img/ol337404b813a5-800.webp 800w" width="480"/><span class="fl">1</span></div><div class="bd"><h3>Lokal biurowy 203</h3><p class="pp">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">53,42 m²</span><span class="cena"><b>30,00 zł/m²</b><span>1 602,60 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="1" data-r="b" href="lokal/lokal-biurowy-202-52-98-m2.html"><div class="ph"><img alt="Lokal biurowy 202, 52,98 m², I piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol22fd3ea5c923-480.webp" srcset="img/ol22fd3ea5c923-480.webp 480w, img/ol22fd3ea5c923-800.webp 800w" width="480"/><span class="fl">1</span></div><div class="bd"><h3>Lokal biurowy 202</h3><p class="pp">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">52,98 m²</span><span class="cena"><b>30,00 zł/m²</b><span>1 589,40 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="1" data-r="b" href="lokal/lokal-biurowy-203-45-41-m2.html"><div class="ph"><img alt="Lokal biurowy 203, 45,41 m², I piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol3397cedfb63b-480.webp" srcset="img/ol3397cedfb63b-480.webp 480w, img/ol3397cedfb63b-800.webp 800w" width="480"/><span class="fl">1</span></div><div class="bd"><h3>Lokal biurowy 203</h3><p class="pp">I piętro · stan: wysoki standard</p><div class="row"><span class="m2">45,41 m²</span><span class="cena"><b>30,00 zł/m²</b><span>1 362,30 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="1" data-r="b" href="lokal/lokal-uzytkowy-biurowy-205-17-72-m2.html"><div class="ph brak"><span>Zdjęcia wkrótce</span><span class="fl">1</span></div><div class="bd"><h3>Lokal użytkowy / biurowy 205</h3><p class="pp">I piętro · stan: dobry</p><div class="row"><span class="m2">17,72 m²</span><span class="cena"><b>22,00 zł/m²</b><span>389,84 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="2" data-r="b" href="lokal/lokal-uzytkowy-biurowy-311-32-36-m2.html"><div class="ph"><img alt="Lokal użytkowy / biurowy 311, 32,36 m², II piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol110adab40ac9-480.webp" srcset="img/ol110adab40ac9-480.webp 480w, img/ol110adab40ac9-800.webp 800w" width="480"/><span class="fl">2</span></div><div class="bd"><h3>Lokal użytkowy / biurowy 311</h3><p class="pp">II piętro · stan: dobry</p><div class="row"><span class="m2">32,36 m²</span><span class="cena"><b>22,00 zł/m²</b><span>711,92 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="3" data-r="h" href="lokal/hala-produkcja-magazyn-400-484-96-m2.html"><div class="ph"><img alt="Hala / Produkcja / Magazyn 400, 484,96 m², III piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol001f10bd251a-480.webp" srcset="img/ol001f10bd251a-480.webp 480w, img/ol001f10bd251a-800.webp 800w" width="480"/><span class="fl">3</span></div><div class="bd"><h3>Hala / Produkcja / Magazyn 400</h3><p class="pp">III piętro · stan: dobry</p><div class="row"><span class="m2">484,96 m²</span><span class="cena"><b>21,00 zł/m²</b><span>10 184,16 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="3" data-r="h" href="lokal/hala-produkcja-magazyn-402-115-50-m2.html"><div class="ph"><img alt="Hala / Produkcja / Magazyn 402, 115,50 m², III piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol3306c29423db-480.webp" srcset="img/ol3306c29423db-480.webp 480w, img/ol3306c29423db-800.webp 800w" width="480"/><span class="fl">3</span></div><div class="bd"><h3>Hala / Produkcja / Magazyn 402</h3><p class="pp">III piętro · stan: wymaga remontu</p><div class="row"><span class="m2">115,50 m²</span><span class="cena"><b>21,00 zł/m²</b><span>2 425,50 zł/mies.</span></span></div></div></a>
+<a class="card" data-p="3" data-r="b" href="lokal/lokal-biurowy-405-50-61-m2.html"><div class="ph"><img alt="Lokal biurowy 405, 50,61 m², III piętro" draggable="false" height="270" loading="lazy" sizes="320px" src="img/ol22511d06f8fb-480.webp" srcset="img/ol22511d06f8fb-480.webp 480w, img/ol22511d06f8fb-800.webp 800w" width="480"/><span class="fl">3</span></div><div class="bd"><h3>Lokal biurowy 405</h3><p class="pp">III piętro · stan: wymaga remontu</p><div class="row"><span class="m2">50,61 m²</span><span class="cena"><b>21,00 zł/m²</b><span>1 062,81 zł/mies.</span></span></div></div></a>
+</div>
+<div class="wrap"><p class="more"><a class="btn btn-c" href="lokale.html">Wszystkie lokale na liście</a><a class="lnk" href="budynek.html">Budynek i parking</a></p></div>
 </section>
-
 <section class="sec bud" id="budynek">
- <div class="wrap">
-  <div>
-   <h2 data-de="Ein Gebäude im Herzen von Zgorzelec">Budynek w samym centrum Zgorzelca</h2>
-   <p data-de="Ein multifunktionales Dienstleistungs- und Geschäftsgebäude aus dem Jahr 1899 an der Hauptstraße der Stadt. In der Nachbarschaft: Ämter, Büros, Geschäfte, Banken und der Busbahnhof. Der größte Teil wurde grundlegend saniert und hat einen hohen Ausbaustandard.">Wielofunkcyjny budynek usługowo-handlowy z 1899 roku, przy głównej ulicy miasta. W sąsiedztwie urzędy, biura, sklepy, banki i dworzec autobusowy. Większa część budynku przeszła remont kapitalny i ma wysoki standard wykończenia.</p>
-   <ul>
-    <li data-de="ca. 7.000 m² Nutzfläche, vollständig unterkellert">ok. 7 000 m² powierzchni użytkowej, całkowicie podpiwniczony</li>
-    <li data-de="drei Treppenhäuser und 2 Lastenaufzüge">trzy klatki schodowe i 2 windy towarowe</li>
-    <li data-de="eingezäunter, beleuchteter und überwachter Parkplatz mit Einfahrtstor">ogrodzony, oświetlony i monitorowany parking z bramą wjazdową</li>
-    <li data-de="Bewachung rund um die Uhr">ochrona przez całą dobę</li>
-   </ul>
-  </div>
-  <div class="tablica" aria-label="Tablica pięter">
-   <div class="t-h"><span data-de="Stockwerk">Piętro</span><span data-de="freie Flächen">wolne lokale</span></div>
-   <button type="button" data-p="3"><span class="fl">3</span><span data-de="3. OG">III piętro</span><span class="n" data-de="3 Flächen · 50,61-484,96 m²">3 lokale · 50,61-484,96 m²</span></button>
-   <button type="button" data-p="2"><span class="fl">2</span><span data-de="2. OG">II piętro</span><span class="n" data-de="1 Fläche · 32,36 m²">1 lokal · 32,36 m²</span></button>
-   <button type="button" data-p="1"><span class="fl">1</span><span data-de="1. OG">I piętro</span><span class="n" data-de="7 Flächen · 17,72-119,27 m²">7 lokali · 17,72-119,27 m²</span></button>
-   <button type="button" data-p="0"><span class="fl">0</span><span data-de="Erdgeschoss">Parter</span><span class="n" data-de="2 Flächen · 76-302,03 m²">2 lokale · 76-302,03 m²</span></button>
-   <button type="button" data-p="-1"><span class="fl">-1</span><span data-de="Untergeschoss">Podziemie</span><span class="n" data-de="1 Fläche · 141,20 m²">1 lokal · 141,20 m²</span></button>
-  </div>
- </div>
-</section>
+<div class="wrap">
+<div>
+<h2>Budynek w samym centrum Zgorzelca</h2>
+<p>Wielofunkcyjny budynek usługowo-handlowy z 1899 roku, przy głównej ulicy miasta. W sąsiedztwie urzędy, biura, sklepy, banki i dworzec autobusowy. Większa część budynku przeszła remont kapitalny i ma wysoki standard wykończenia.</p>
+<ul>
+<li>ok. 7 000 m² powierzchni użytkowej, całkowicie podpiwniczony</li>
+<li>trzy klatki schodowe i 2 windy towarowe</li>
+<li>ogrodzony, oświetlony i monitorowany parking z bramą wjazdową</li>
+<li>ochrona przez całą dobę</li>
+</ul>
+</div>
+<div aria-label="Tablica pięter" class="tablica"><div class="t-h"><span>Piętro</span><span>wolne lokale</span></div><button data-p="3" type="button"><span class="fl">3</span><span>III piętro</span><span class="n">3 lokale · 50,61-484,96 m²</span></button><button data-p="2" type="button"><span class="fl">2</span><span>II piętro</span><span class="n">1 lokal · 32,36 m²</span></button><button data-p="1" type="button"><span class="fl">1</span><span>I piętro</span><span class="n">7 lokali · 17,72-119,27 m²</span></button><button data-p="0" type="button"><span class="fl">0</span><span>Parter</span><span class="n">2 lokale · 76-302,03 m²</span></button><button data-p="-1" type="button"><span class="fl">-1</span><span>Podziemie</span><span class="n">1 lokal · 141,20 m²</span></button></div>
+</div>
 
-<section class="sec">
- <div class="wrap">
-  <div class="head"><div><h2 data-de="So sehen die Flächen aus">Tak wyglądają wnętrza</h2><p data-de="Fotos aus den aktuellen Angeboten: Büros, Säle, die Produktionshalle und der Eingang.">Zdjęcia z obecnych ofert: biura, sale, hala produkcyjna i wejście.</p></div></div>
-  <div class="gal">
-   <figure><img src="img/wnetrze-biuro-1280.webp" srcset="img/wnetrze-biuro-640.webp 640w, img/wnetrze-biuro-1280.webp 1280w" sizes="(max-width:899px) 100vw, 800px" width="1280" height="720" alt="Biuro z recepcją w lokalu 112 na parterze" loading="lazy"><figcaption data-de="Büro 112, Erdgeschoss">Biuro 112, parter</figcaption></figure>
-   <figure><img src="img/wnetrze-wejscie-640.webp" srcset="img/wnetrze-wejscie-640.webp 640w, img/wnetrze-wejscie-1280.webp 1280w" sizes="(max-width:899px) 100vw, 800px" width="640" height="360" alt="Wejście do lokalu 112 z łukowym przejściem" loading="lazy"><figcaption data-de="Eingang zu Fläche 112">Wejście do lokalu 112</figcaption></figure>
-   <figure><img src="img/wnetrze-sala-640.webp" srcset="img/wnetrze-sala-640.webp 640w, img/wnetrze-sala-1280.webp 1280w" sizes="(max-width:899px) 50vw, 400px" width="640" height="360" alt="Sala z kolumnami w lokalu 111 na parterze" loading="lazy"><figcaption data-de="Fläche 111, 302 m²">Lokal 111, 302 m²</figcaption></figure>
-   <figure><img src="img/wnetrze-hala-640.webp" srcset="img/wnetrze-hala-640.webp 640w, img/wnetrze-hala-1280.webp 1280w" sizes="(max-width:899px) 50vw, 400px" width="640" height="360" alt="Hala produkcyjna 400 na III piętrze" loading="lazy"><figcaption data-de="Halle 400, 485 m²">Hala 400, 485 m²</figcaption></figure>
-   <figure><img src="img/wnetrze-recepcja-640.webp" srcset="img/wnetrze-recepcja-640.webp 640w, img/wnetrze-recepcja-1280.webp 1280w" sizes="(max-width:899px) 50vw, 400px" width="640" height="360" alt="Recepcja w lokalu 112" loading="lazy"><figcaption data-de="Empfang in Fläche 112">Recepcja w lokalu 112</figcaption></figure>
-  </div>
- </div>
 </section>
-
-<section class="sec sec-s" id="pakiet">
- <div class="wrap">
-  <div class="head"><div><h2 data-de="Was das Mietpaket umfasst">Co obejmuje pakiet najmu</h2><p data-de="Wir vermieten nicht nur Quadratmeter. Wir bereiten die Fläche so vor, dass Sie gleich am ersten Tag arbeiten können.">Nie wynajmujemy samych metrów. Przygotujemy lokal tak, żeby od pierwszego dnia dało się w nim pracować.</p></div></div>
-  <div class="pak">
-   <div><h3 data-de="Auswahl der Fläche">Wybór lokalu</h3><p data-de="Gemeinsam legen wir den Rohbauzustand oder die schlüsselfertige Ausführung in beliebigem Standard fest. Die Kosten können in die Miete eingerechnet werden.">Wspólnie ustalimy stan deweloperski albo wykończenie pod klucz w dowolnym standardzie. Koszt może być wliczony w czynsz.</p></div>
-   <div><h3 data-de="Hilfe bei der Planung">Pomoc w projektowaniu</h3><p data-de="Wenn Sie keine Erfahrung mit der Anpassung einer Fläche haben, machen wir das gemeinsam. Die Formalitäten übernehmen wir.">Jeśli nie masz doświadczenia w dostosowaniu lokalu, zrobimy to razem. Sprawy formalne bierzemy na siebie.</p></div>
-   <div><h3 data-de="Anpassung der Installationen">Dostosowanie instalacji</h3><p data-de="Jede Fläche kann Installationen nach den Bedürfnissen des Mieters erhalten.">Każdy lokal może mieć instalacje dopasowane do potrzeb najemcy.</p></div>
-   <div><h3 data-de="Innenausbau">Aranżacja wnętrza</h3><p data-de="Wir können Ihre Fläche schlüsselfertig vorbereiten, mit Fachleuten, mit denen wir zusammenarbeiten.">Możemy przygotować lokal pod klucz, z projektantami, z którymi współpracujemy.</p></div>
-   <div><h3 data-de="Firmenschild">Tabliczka z logo</h3><p data-de="Ihr Logo und Firmenname an der Fassade und am Eingang der Fläche.">Logo i nazwa firmy na elewacji oraz przy wejściu do lokalu.</p></div>
-   <div><h3 data-de="Eigene Parkplätze und Website">Parking i informacja na stronie</h3><p data-de="Parkplätze auf dem bewachten Gelände und der Name Ihrer Firma auf unserer Website.">Miejsca postojowe na strzeżonym placu i nazwa Twojej firmy na naszej stronie.</p></div>
-  </div>
-  <div class="kroki" style="margin-top:56px">
-   <div><h3 data-de="Fläche finden">Znajdź lokal</h3><p data-de="Sehen Sie sich die freien Flächen an oder sagen Sie uns, was Sie brauchen.">Przejrzyj wolne lokale albo powiedz nam, czego szukasz.</p></div>
-   <div><h3 data-de="Termin vereinbaren">Umów się</h3><p data-de="Wir zeigen Ihnen die Fläche vor Ort und besprechen die Anpassung.">Pokażemy lokal na miejscu i ustalimy zakres adaptacji.</p></div>
-   <div><h3 data-de="Unterschreiben und Schlüssel abholen">Podpisz i odbierz klucz</h3><p data-de="Klare Regeln: Was vereinbart ist, gilt.">Jasne zasady: to, co ustalimy, obowiązuje.</p></div>
-  </div>
- </div>
-</section>
-
 <section class="pas">
- <div class="wrap">
-  <h2 data-de="Zgorzelec und Görlitz, auf beiden Seiten der Neiße">Zgorzelec i Görlitz, po obu stronach Nysy</h2>
-  <p data-de="Wir sprechen Polnisch und Deutsch. Rufen Sie an oder schreiben Sie uns, wir antworten mit den Details zu der Fläche, die Sie interessiert.">Rozmawiamy po polsku i po niemiecku. Zadzwoń albo napisz, odpowiemy ze szczegółami lokalu, który Cię interesuje.</p>
-  <div class="cta"><a class="btn btn-w" href="tel:+48511235259">+48 511 235 259</a><a class="btn btn-o" href="#kontakt" data-de="Nachricht schreiben">Napisz wiadomość</a></div>
- </div>
+<div class="wrap">
+<h2>Zgorzelec i Görlitz, po obu stronach Nysy</h2>
+<p>Rozmawiamy po polsku i po niemiecku. Zadzwoń albo napisz, odpowiemy ze szczegółami lokalu, który Cię interesuje.</p>
+<div class="cta"><a class="btn btn-w" href="tel:+48511235259">+48 511 235 259</a><a class="btn btn-o" href="kontakt.html">Napisz wiadomość</a></div>
+</div>
 </section>
-
 <section class="sec" id="kontakt">
- <div class="wrap kont">
-  <div>
-   <h2 data-de="Kontakt">Kontakt</h2>
-   <dl class="dane">
-    <div><dt data-de="Adresse">Adres</dt><dd>ul. Armii Krajowej 13<br>59-900 Zgorzelec</dd></div>
-    <div><dt data-de="Telefon">Telefon</dt><dd><a href="tel:+48511235259">+48 511 235 259</a></dd></div>
-    <div><dt>E-mail</dt><dd><a href="mailto:biuro@property.zgorzelec.pl">biuro@property.zgorzelec.pl</a></dd></div>
-    <div><dt data-de="Büro">Biuro</dt><dd data-de="Mo-Fr 8:00-16:00&lt;br&gt;Sa 8:00-13:00">pon.-pt. 8:00-16:00<br>sob. 8:00-13:00</dd></div>
-   </dl>
-   <div class="mapa" id="mapa"><button class="btn btn-c" type="button" id="mapa-b" data-de="Karte anzeigen (Google Maps)">Pokaż mapę Google</button></div>
-  </div>
-  <form id="form" novalidate>
-   <h3 data-de="Fragen Sie nach einer Fläche">Zapytaj o lokal</h3>
-   <label><span data-de="Vor- und Nachname">Imię i nazwisko</span><input name="n" autocomplete="name"></label>
-   <label><span data-de="Telefon oder E-Mail">Telefon lub e-mail</span><input name="k" autocomplete="email"></label>
-   <label><span data-de="Welche Fläche?">Który lokal?</span><select name="l"><option data-de="Ich weiß es noch nicht">Jeszcze nie wiem</option><option>Lokal użytkowy / Magazyn, 141,20 m²</option><option>Lokale / Praktyki / Warsztaty 111, 302,03 m²</option><option>Lokal biurowy / Praktyki 112, 76 m²</option><option>Lokal użytkowy 204, 119,27 m²</option><option>Lokal biurowy 202, 60,03 m²</option><option>Lokal biurowy 203, 55,81 m²</option><option>Lokal biurowy 203, 53,42 m²</option><option>Lokal biurowy 202, 52,98 m²</option><option>Lokal biurowy 203, 45,41 m²</option><option>Lokal użytkowy / biurowy 205, 17,72 m²</option><option>Lokal użytkowy / biurowy 311, 32,36 m²</option><option>Hala / Produkcja / Magazyn 400, 484,96 m²</option><option>Hala / Produkcja / Magazyn 402, 115,50 m²</option><option>Lokal biurowy 405, 50,61 m²</option></select></label>
-   <label><span data-de="Nachricht">Wiadomość</span><textarea name="w" rows="4"></textarea></label>
-   <button class="btn btn-c" type="submit" data-de="Senden">Wyślij</button>
-   <p class="f-msg" id="f-msg" hidden data-de="Das ist eine Vorschau, das Formular funktioniert auf der fertigen Website.">To podgląd, formularz zadziała na docelowej stronie.</p>
-  </form>
- </div>
+<div class="wrap kont">
+<div>
+<h2>Kontakt</h2>
+<dl class="dane">
+<div><dt>Adres</dt><dd>ul. Armii Krajowej 13<br/>59-900 Zgorzelec</dd></div>
+<div><dt>Telefon</dt><dd><a href="tel:+48511235259">+48 511 235 259</a></dd></div>
+<div><dt>E-mail</dt><dd><a href="mailto:biuro@property.zgorzelec.pl">biuro@property.zgorzelec.pl</a></dd></div>
+<div><dt>Biuro</dt><dd>pon.-pt. 8:00-16:00<br/>sob. 8:00-13:00</dd></div>
+</dl>
+<div class="mapa" id="mapa"><button class="btn btn-c" id="mapa-b" type="button">Pokaż mapę Google</button></div>
+</div>
+<form class="fm" novalidate="">
+<h3>Zapytaj o lokal</h3><label><span>Który lokal?</span><select name="l"><option>Jeszcze nie wiem</option><option>Lokal użytkowy / Magazyn, 141,20 m²</option><option>Lokale / Praktyki / Warsztaty 111, 302,03 m²</option><option>Lokal biurowy / Praktyki 112, 76 m²</option><option>Lokal użytkowy 204, 119,27 m²</option><option>Lokal biurowy 202, 60,03 m²</option><option>Lokal biurowy 203, 55,81 m²</option><option>Lokal biurowy 203, 53,42 m²</option><option>Lokal biurowy 202, 52,98 m²</option><option>Lokal biurowy 203, 45,41 m²</option><option>Lokal użytkowy / biurowy 205, 17,72 m²</option><option>Lokal użytkowy / biurowy 311, 32,36 m²</option><option>Hala / Produkcja / Magazyn 400, 484,96 m²</option><option>Hala / Produkcja / Magazyn 402, 115,50 m²</option><option>Lokal biurowy 405, 50,61 m²</option></select></label>
+<label><span>Imię i nazwisko</span><input autocomplete="name" name="n"/></label>
+<label><span>Telefon lub e-mail</span><input autocomplete="email" name="k"/></label>
+<label><span>Wiadomość</span><textarea name="w" rows="4"></textarea></label>
+<label class="zgoda"><input name="z" type="checkbox"/><span>Zapoznałem się z <a href="polityka-prywatnosci.html">polityką prywatności</a>.</span></label>
+<button class="btn btn-c" type="submit">Wyślij</button>
+<p class="f-msg" hidden="">To podgląd, formularz zadziała na docelowej stronie.</p>
+</form>
+</div>
 </section>
 </main>
-
 <footer class="foot">
- <div class="wrap">
-  <div class="cols">
-   <div><h3>property.zgorzelec.pl</h3><p data-de="Gewerbeflächen zur Miete im Zentrum von Zgorzelec: Büros, Dienstleistungsflächen, Hallen und Lager.">Lokale do wynajęcia w centrum Zgorzelca: biura, lokale usługowe, hale i magazyny.</p></div>
-   <div><h3 data-de="Website">Strona</h3><ul><li><a href="#lokale" data-de="Freie Flächen">Wolne lokale</a></li><li><a href="#budynek" data-de="Das Gebäude">Budynek</a></li><li><a href="#pakiet" data-de="Mietpaket">Pakiet najmu</a></li><li><a href="#kontakt" data-de="Kontakt">Kontakt</a></li></ul></div>
-   <div><h3 data-de="Regeln">Regulaminy</h3><ul><li data-de="Parkplatzordnung">Regulamin parkingu</li><li data-de="Schrankenordnung">Regulamin szlabanu</li><li data-de="Datenschutz und Cookies">Polityka cookies</li></ul></div>
-   <div><h3 data-de="Kontakt">Kontakt</h3><ul><li><a href="tel:+48511235259">+48 511 235 259</a></li><li><a href="mailto:biuro@property.zgorzelec.pl">biuro@property.zgorzelec.pl</a></li><li>ul. Armii Krajowej 13</li></ul></div>
-  </div>
-  <div class="bot"><span>&copy; 2026 property.zgorzelec.pl</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=property.zgorzelec.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
- </div>
+<div class="wrap">
+<div class="cols">
+<div><h3>lokale-zgorzelec.pl</h3><p>Lokale do wynajęcia w centrum Zgorzelca: biura, lokale usługowe, hale i magazyny. Właściciel: BAYER BRIGITTE.</p></div>
+<div><h3>Strona</h3><ul><li><a href="lokale.html">Lokale do wynajęcia</a></li><li><a href="budynek.html">Budynek i parking</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+<div><h3>Regulaminy</h3><ul><li><a href="regulamin-serwisu.html">Regulamin serwisu</a></li><li><a href="regulamin-parkingu.html">Regulamin parkingu</a></li><li><a href="regulamin-szlabanu.html">Regulamin szlabanu</a></li><li><a href="formalne-zalatwianie-spraw.html">Formalne załatwianie spraw</a></li><li><a href="polityka-prywatnosci.html">Polityka prywatności i cookies</a></li></ul></div>
+<div><h3>Kontakt</h3><ul><li><a href="tel:+48511235259">+48 511 235 259</a></li><li><a href="mailto:biuro@property.zgorzelec.pl">biuro@property.zgorzelec.pl</a></li><li>ul. Armii Krajowej 13<br/>59-900 Zgorzelec</li><li>pon.-pt. 8-16, sob. 8-13</li></ul></div>
+</div>
+<div class="bot"><span>© 2026 lokale-zgorzelec.pl</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=lokale-zgorzelec.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg aria-hidden="true" fill="currentColor" focusable="false" viewbox="0 0 64 64"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"></path><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"></path><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"></path></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+</div>
 </footer>
-
-<div class="cookies" id="ck" hidden><span data-de="Wir verwenden nur notwendige Cookies. Die Google-Karte wird erst nach dem Klicken geladen.">Używamy tylko niezbędnych plików cookies. Mapa Google ładuje się dopiero po kliknięciu.</span><button class="btn btn-c" type="button" id="ck-b">OK</button></div>
-<script>
-(function(){var c=document.getElementById('ck');try{if(!localStorage.getItem('ck'))c.hidden=false}catch(e){c.hidden=false}document.getElementById('ck-b').onclick=function(){c.hidden=true;try{localStorage.setItem('ck','1')}catch(e){}}})();
-</script>
-<script>
-(function(){
-var d=document;
-// menu mobilne
-var b=d.querySelector('.burger'),n=d.getElementById('nav');
-b.onclick=function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)};
-n.querySelectorAll('a').forEach(function(a){a.onclick=function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
-// PL / DE
-var els=d.querySelectorAll('[data-de]');els.forEach(function(e){e.dataset.pl=e.innerHTML});
-function lang(l){els.forEach(function(e){e.innerHTML=l=='de'?e.dataset.de:e.dataset.pl});d.documentElement.lang=l;d.querySelectorAll('.lang button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.l==l)})}
-d.querySelectorAll('.lang button').forEach(function(x){x.onclick=function(){lang(x.dataset.l)}});
-// filtr pieter
-var rail=d.getElementById('rail'),cards=rail.querySelectorAll('.card');
-function filtr(p){cards.forEach(function(c){c.hidden=!(p=='all'||c.dataset.p==p)});d.querySelectorAll('.filtr button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.p==p)});rail.scrollLeft=0}
-d.querySelectorAll('.filtr button').forEach(function(x){x.onclick=function(){filtr(x.dataset.p)}});
-d.querySelectorAll('.tablica button').forEach(function(x){x.onclick=function(){filtr(x.dataset.p);d.getElementById('lokale').scrollIntoView()}});
-d.querySelectorAll('.rail-nav button').forEach(function(x){x.onclick=function(){rail.scrollBy({left:340*x.dataset.k,behavior:'smooth'})}});
-// przesuwanie mysza
-var down=false,sx=0,sl=0,moved=false;
-rail.addEventListener('mousedown',function(e){down=true;moved=false;sx=e.pageX;sl=rail.scrollLeft});
-window.addEventListener('mousemove',function(e){if(!down)return;var dx=e.pageX-sx;if(Math.abs(dx)>5){moved=true;rail.classList.add('drag')}rail.scrollLeft=sl-dx});
-window.addEventListener('mouseup',function(){down=false;setTimeout(function(){rail.classList.remove('drag')},0)});
-rail.addEventListener('click',function(e){if(moved){e.preventDefault();moved=false}},true);
-rail.addEventListener('dragstart',function(e){e.preventDefault()});
-// mapa po kliknieciu
-d.getElementById('mapa-b').onclick=function(){d.getElementById('mapa').innerHTML='<iframe title="Mapa: ul. Armii Krajowej 13, Zgorzelec" src="https://www.google.com/maps?q=51.150147,15.011112&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'};
-// formularz pokazowy
-d.getElementById('form').onsubmit=function(e){e.preventDefault();d.getElementById('f-msg').hidden=false};
-})();
-</script>
+<div class="cookies" hidden="" id="ck"><span>Używamy tylko niezbędnych plików cookies. Mapa Google ładuje się dopiero po kliknięciu.</span><button class="btn btn-c" id="ck-b" type="button">OK</button></div>
+<script defer="" src="js/main.js"></script>
 </body>
 </html>

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://property.zgorzelec.pl/sitemap.xml
+Sitemap: https://lokale-zgorzelec.pl/sitemap.xml
